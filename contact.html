@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Mercy Njeru</title>
+  <meta name="description" content="Contact page for Mercy Njeru's portfolio.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <script src="script.js" defer></script>
+  <style>
+     html, body {
+       height: 100%;
+       margin: 0;
+     }
+
+     /* Make the page a column and let main expand so footer sits at the bottom */
+     body {
+       display: flex;
+       flex-direction: column;
+       min-height: 100vh;
+       font-family: sans-serif;
+     }
+
+     main {
+       flex: 1 0 auto; /* main takes remaining space */
+     }
+
+     nav  {
+            list-style-type: none;
+            padding: 0;
+            font-family: cursive;
+            font-size: 20px;
+            background-color: powderblue;
+            opacity: 0.7;
+            height: 50px;
+            display: flex;
+            justify-content: flex-start;
+            padding-left: 0%;
+            margin: 0;
+        }
+        .navbrand {
+            font-weight: bolder;
+            font-size: 24px;
+            margin-right: auto;
+            padding-left: 15px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            color: mediumpurple;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: mediumpurple;
+        }
+        nav ul li a:hover {
+            text-decoration: wavy underline;
+        }
+
+        nav ul li:last-child {
+            margin-right: 15px;
+        }
+        body{
+            background-color: powderblue;
+        }
+        .footer-content {
+            justify-content: space-evenly;
+            padding: 20px;
+            background-color: mediumpurple;
+            color: black;
+            display: flex;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .box-footer {
+            margin-top: auto;
+            background-color: rgba(147,112,219,0.7);
+            padding: 18px 12px;
+            text-align: center;
+            color: rgba(76,0,153,0.9);
+        }
+        .contact-hero {
+       text-align: center;
+       padding: 48px 20px;
+       background: linear-gradient(135deg, rgba(107,70,255,0.08), rgba(255,184,107,0.08));
+     }
+
+     .contact-hero h1 {
+       font-size: 2rem;
+       color: #2b2b2b;
+       margin: 0 0 12px;
+     }
+
+     .contact-hero p {
+       color: #666;
+       font-size: 1.05rem;
+       margin: 0;
+     }
+
+     .contact-form {
+       max-width: 600px;
+       margin: 48px auto;
+       padding: 0 20px;
+     }
+
+     .contact-form form {
+       display: flex;
+       flex-direction: column;
+       gap: 20px;
+     }
+
+     .contact-form label {
+       font-weight: 600;
+       color: #2b2b2b;
+       font-size: 0.95rem;
+       display: block;
+       margin-bottom: 6px;
+     }
+
+     .contact-form input,
+     .contact-form textarea {
+       padding: 12px 14px;
+       border: 2px solid #e0e0e0;
+       border-radius: 8px;
+       font-size: 1rem;
+       font-family: inherit;
+       transition: border-color 0.2s ease, box-shadow 0.2s ease;
+     }
+
+     .contact-form input:focus,
+     .contact-form textarea:focus {
+       outline: none;
+       border-color: #6b46ff;
+       box-shadow: 0 0 0 3px rgba(107,70,255,0.1);
+     }
+
+     .contact-form button {
+       background-color: #6b46ff;
+       color: white;
+       padding: 12px 20px;
+       border: none;
+       border-radius: 8px;
+       font-weight: 600;
+       font-size: 1rem;
+       cursor: pointer;
+       transition: transform 0.14s ease, box-shadow 0.14s ease;
+     }
+
+     .contact-form button:hover {
+       transform: translateY(-2px);
+       box-shadow: 0 6px 18px rgba(107,70,255,0.3);
+     }
+
+     .contact-form button:active {
+       transform: translateY(0);
+     }
+  </style>
+  <nav>
+    <div class="navbrand">MY PORTFOLIO</div>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="curriculum vitae.html">Curriculum vitae</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</head>
+<body>
+  
+  <main>
+    <section class="contact-hero">
+      <h1 class="animate_animated animate__backInDown">Contact</h1>
+      <p>Want to work together or ask a question? Send a message below.</p>
+    </section>
+
+    <section class="contact-form">
+      <form action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit" class="btn">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="box-footer">
+    <h3>Find me on</h3>
+    <div class="footer-content">
+    <p>mercynjeru562@gmail.com</p>
+    <p>+254746727096</p>
+    </div>
+  </footer>
+</body>
+</html>

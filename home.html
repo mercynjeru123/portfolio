@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        nav  {
+            list-style-type: none;
+            padding: 0;
+            font-family: cursive;
+            font-size: 20px;
+            background-color: powderblue;
+            opacity: 0.7;
+            height: 50px;
+            display: flex;
+            justify-content: flex-start;
+            padding-left: 0%;
+            border-style: outset;
+            border-color: mediumpurple;
+          
+        }
+
+        .navbrand {
+            font-weight: bolder;
+            font-size: 24px;
+            margin-right: auto;
+            padding-left: 0px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            color: mediumpurple;
+            
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: mediumpurple;
+            
+        }
+
+        nav ul li a:hover {
+            text-decoration: wavy underline;
+        }
+
+        nav ul li:last-child {
+            margin-right: auto;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .fullpageimg img {
+           position: absolute;
+           top: 0;
+           left: 0;
+           width: 100vw;
+           height: 100vh;
+           object-fit: cover;
+           z-index: -1; 
+           opacity: 0.8;
+        }
+    </style>
+    <nav>
+        <div class="navbrand">
+            <span class="tagline">MY PORTFOLIO</span>
+        </div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="curriculum vitae.html">Curriculum vitae</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;color:black;font: size 150px;; "
+            id="title">Welcome to my page!</h1>
+    </div>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="fullpageimg">
+    <img src="image1.jpg" alt="">
+    </div>
+    <button style="background-color:rgb(251, 213, 167);" id="changeBtn">Click me</button>
+    <div>
+    <h2 style="font-family: 'Courier New', Courier, monospace;font-size: medium;font-weight: bolder ;color:black;">This website will give you more insight on who I am and my programming journey.</h2>
+    </div>
+    <p style="font-family: 'Courier New', Courier, monospace;font-size: medium;font-weight: bold;">Hi there,my name is Mercy Njeru and welcome to my portfolio.</p>
+    <p style="font-family: 'Courier New', Courier, monospace;font-size: medium;font-weight: bold;">Currently I am pursuing a degree in software engineering at the united states international university-africa.I
+        have a small background in web development and im eager to learn even more and build my skill in software
+        development.</p>
+    <p style="font-family: 'Courier New', Courier, monospace;font-size: medium;font-weight: bold;">This web page will give you an insight on my projects and enable you to understand a little bit about me and my
+        skill set.
+        I hope you enjoy navigating through my page!
+    </p>
+
+
+</body>
+
+</html>
