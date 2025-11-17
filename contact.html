@@ -1,214 +1,234 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Contact — Mercy Njeru</title>
-  <meta name="description" content="Contact page for Mercy Njeru's portfolio.">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <meta name="description" content="Contact page for Mercy Njeru's portfolio." />
+  <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
+
   <style>
-     html, body {
-       height: 100%;
-       margin: 0;
-     }
+    /* nav container */
+    nav.site-nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 8px 18px;
+      background: rgba(176, 224, 230, 0.95);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
 
-     /* Make the page a column and let main expand so footer sits at the bottom */
-     body {
-       display: flex;
-       flex-direction: column;
-       min-height: 100vh;
-       font-family: sans-serif;
-     }
+    /* brand styling */
+    .navbrand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: mediumpurple;
+      font-family: cursive;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      margin-right: auto;
+    }
 
-     main {
-       flex: 1 0 auto; /* main takes remaining space */
-     }
+    /* remove bullets and display horizontally */
+    nav.site-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
 
-     nav  {
-            list-style-type: none;
-            padding: 0;
-            font-family: cursive;
-            font-size: 20px;
-            background-color: powderblue;
-            opacity: 0.7;
-            height: 50px;
-            display: flex;
-            justify-content: flex-start;
-            padding-left: 0%;
-            margin: 0;
-        }
-        .navbrand {
-            font-weight: bolder;
-            font-size: 24px;
-            margin-right: auto;
-            padding-left: 15px;
-            display: flex;
-            justify-content: flex-start;
-            align-items: center;
-            color: mediumpurple;
-        }
+    nav.site-nav li {
+      display: inline-block;
+      margin: 0;
+      font-family: cursive;
+      font-size: 20px;
+    }
 
-        nav ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            gap: 15px;
-            align-items: center;
-        }
+    nav.site-nav a {
+      text-decoration: none;
+      color: mediumpurple;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
 
-        nav ul li {
-            display: inline;
-            margin-left: 0;
-        }
+    nav.site-nav a:hover {
+      background: rgba(107, 70, 255, 0.08);
+      text-decoration: wavy underline;
+    }
 
-        nav ul li a {
-            text-decoration: none;
-            color: mediumpurple;
-        }
-        nav ul li a:hover {
-            text-decoration: wavy underline;
-        }
+    :root{
+      --nav-height:64px;
+      --gap:18px;
+    }
+    
+    *,*::before,*::after{box-sizing:border-box}
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      font-family:cursive;
+      color: #222;
+      background-color: powderblue;
+      justify-content: flex-start;
+      list-style-type: none;
+      
+    }
 
-        nav ul li:last-child {
-            margin-right: 15px;
-        }
-        body{
-            background-color: powderblue;
-        }
-        .footer-content {
-            justify-content: space-evenly;
-            padding: 20px;
-            background-color: mediumpurple;
-            color: black;
-            display: flex;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-        .box-footer {
-            margin-top: auto;
-            background-color: rgba(147,112,219,0.7);
-            padding: 18px 12px;
-            text-align: center;
-            color: rgba(76,0,153,0.9);
-        }
-        .contact-hero {
-       text-align: center;
-       padding: 48px 20px;
-       background: linear-gradient(135deg, rgba(107,70,255,0.08), rgba(255,184,107,0.08));
-     }
 
-     .contact-hero h1 {
-       font-size: 2rem;
-       color: #2b2b2b;
-       margin: 0 0 12px;
-     }
+    /* sticky nav and page spacing so content doesn't sit under it */
+    nav.site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-height);
+      display:flex;
+      align-items:center;
+      gap:var(--gap);
+      padding: 8px 18px;
+      background: rgba(176,224,230,0.95);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      .
+    }
+    main { flex: 1 0 auto; padding-top: 18px; }
 
-     .contact-hero p {
-       color: #666;
-       font-size: 1.05rem;
-       margin: 0;
-     }
+    
+    .contact-hero{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 48px 20px;
+      background: transparent;
+      gap: 20px;
+    }
 
-     .contact-form {
-       max-width: 600px;
-       margin: 48px auto;
-       padding: 0 20px;
-     }
+    .contact-hero .hero-card{
+      width:100%;
+      max-width:980px;
+      background: rgba(147,112,219,0.4);
+      box-shadow:0 10px 30px rgba(16,24,40,0.08);
+      padding:36px;
+      display:grid;
+      grid-template-columns: 1fr minmax(220px, 37%);
+      gap:28px;
+      align-items:center;
+      color:#fff;
+      backdrop-filter: blur(6px);
+      position: relative;
+    }
 
-     .contact-form form {
-       display: flex;
-       flex-direction: column;
-       gap: 20px;
-     }
+    /* make layout responsive & avoid overlap */
+    @media (max-width:900px){
+      .contact-hero .hero-card{ grid-template-columns: 1fr; padding:28px; }
+    }
 
-     .contact-form label {
-       font-weight: 600;
-       color: #2b2b2b;
-       font-size: 0.95rem;
-       display: block;
-       margin-bottom: 6px;
-     }
+    .contact-hero h1{ margin:0 0 8px; font-size:1.9rem; color:#fff; }
+    .contact-hero p.lead{ margin:0 0 18px; color:rgba(255,255,255,0.92); line-height:1.5; }
 
-     .contact-form input,
-     .contact-form textarea {
-       padding: 12px 14px;
-       border: 2px solid #e0e0e0;
-       border-radius: 8px;
-       font-size: 1rem;
-       font-family: inherit;
-       transition: border-color 0.2s ease, box-shadow 0.2s ease;
-     }
+    /* contact form: inline but safe -- no fixed widths that cause overlap */
+    .contact-form{ max-width:980px; margin: 36px auto; padding: 0 18px; width:100%; box-sizing:border-box; }
+    .contact-form form{
+      display:flex;
+      flex-wrap:wrap;
+      gap:16px;
+      align-items:flex-start;
+    }
+    .contact-form form > div{ flex:1 1 300px; min-width:220px; }
+    .contact-form .row{ display:flex; gap:16px; width:100%; flex-wrap:wrap; }
+    .contact-form .row > div{ flex:1 1 0; min-width: 140px; }
 
-     .contact-form input:focus,
-     .contact-form textarea:focus {
-       outline: none;
-       border-color: #6b46ff;
-       box-shadow: 0 0 0 3px rgba(107,70,255,0.1);
-     }
+    .contact-form input,
+    .contact-form textarea{
+      width:100%;
+      padding:12px 14px;
+      border:1.5px solid #e6e6e6;
+      border-radius:10px;
+      font-size:1rem;
+      font-family:inherit;
+      transition: border-color .18s ease, box-shadow .18s ease;
+      background-clip: padding-box;
+    }
+    .contact-form textarea{ min-height:150px; resize:vertical; }
 
-     .contact-form button {
-       background-color: #6b46ff;
-       color: white;
-       padding: 12px 20px;
-       border: none;
-       border-radius: 8px;
-       font-weight: 600;
-       font-size: 1rem;
-       cursor: pointer;
-       transition: transform 0.14s ease, box-shadow 0.14s ease;
-     }
+    /* submit button alignment that won't overlap */
+    .contact-form .actions{ display:flex; justify-content:flex-end; width:100%; }
+    .btn{ display:inline-block; padding:12px 18px; border-radius:10px; background:#6b46ff; color:#fff; border:0; cursor:pointer;display: flex; }
+    @media (max-width:640px){
+      .contact-form form > div{ flex-basis:100%; min-width:0; }
+      .contact-form .actions{ justify-content:stretch; }
+      .btn{ width:100%; }
+    }
 
-     .contact-form button:hover {
-       transform: translateY(-2px);
-       box-shadow: 0 6px 18px rgba(107,70,255,0.3);
-     }
+    /* footer safe placement */
+    .box-footer{ margin-top:auto; background-color: rgba(147,112,219,0.12); padding:20px 12px; text-align:center; color: rgba(44,12,88,0.9); position:relative; z-index:1; }
 
-     .contact-form button:active {
-       transform: translateY(0);
-     }
+    /* small helpers to avoid z-index overlap */
+    .contact-hero .hero-card, .contact-form, .box-footer { transform: translateZ(0); }
   </style>
-  <nav>
-    <div class="navbrand">MY PORTFOLIO</div>
+</head>
+
+<body>
+  <nav class="site-nav">
+    <div class="navbrand">NJERU MERCY</div>
     <ul>
       <li><a href="home.html">Home</a></li>
-      <li><a href="curriculum vitae.html">Curriculum vitae</a></li>
       <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="About Me.html">About Me</a></li>
     </ul>
   </nav>
-</head>
-<body>
-  
+
   <main>
     <section class="contact-hero">
-      <h1 class="animate_animated animate__backInDown">Contact</h1>
-      <p>Want to work together or ask a question? Send a message below.</p>
+      <div class="hero-card">
+        <div>
+          <h1>Contact</h1>
+          <p class="lead">Want to work together or ask a question? Send a message below.</p>
+        </div>
+        <img src="20251107_150702.jpg" alt="Contact illustration" style="width:150px;border-radius:50%;height:150px ;object-fit: cover;">
+      </div>
     </section>
 
-    <section class="contact-form">
+    <section class="contact-form" aria-labelledby="contact-heading">
       <form action="#" method="post" novalidate>
-        <label for="name">Name</label>
-        <input id="name" name="name" type="text" required>
+        <div class="row">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your name" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
+        </div>
 
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" required>
+        <div>
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Project, question, etc." />
+        </div>
 
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="6" required></textarea>
+        <div style="flex:1 1 100%; min-width: 220px;">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project..."></textarea>
+        </div>
 
-        <button type="submit" class="btn">Send message</button>
+        <div class="actions">
+          <button type="submit" class="btn">Send message</button>
+        </div>
       </form>
     </section>
   </main>
 
   <footer class="box-footer">
-    <h3>Find me on</h3>
     <div class="footer-content">
-    <p>mercynjeru562@gmail.com</p>
-    <p>+254746727096</p>
+      <h3 style="margin:0 0 6px;">Contact Me</h3>
+      <p style="margin:0.25rem 0;">Email: <a href="mailto:mercy@example.com">mmmnjeru1usiu.ac.ke</a></p>
+      <p style="margin:0.25rem 0;">Phone: +254 746727096</p>
     </div>
   </footer>
 </body>
